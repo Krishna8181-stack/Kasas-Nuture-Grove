@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kasa's Nurture Grove | Apple orchard in Rohru, Himachal Pradesh</title>
+<meta name="description" content="Family apple orchard in Rohru, Himachal Pradesh, since 1989. Box orders from 5 kg and bulk enquiries.">
+<link rel="icon" href="images/logo.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="brand" href="#home"><span class="badge"><img src="images/logo.png" alt=""></span>Kasa's Nurture Grove</a>
+  <button id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav">
+    <a href="#story">Our story</a><a href="#apples">Our apples</a><a href="#gallery">Gallery</a><a href="#order">Order</a><a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+<section id="home" class="hero">
+  <img class="herologo" src="images/logo.png" alt="Kasa's Nurture Grove logo">
+  <h1>Farm fresh apples from Rohru</h1>
+  <p>Kasa's Nurture Grove, growing apples in Himachal Pradesh since 1989.</p>
+  <p class="season" id="season">Apple season: August to October</p>
+  <div class="actions"><a class="btn" href="#order">Order or enquire</a><a class="btn ghost" href="#story">About the orchard</a></div>
+</section>
+
+<section id="story" class="split">
+  <div>
+    <h2>Our story</h2>
+    <p>We are three siblings, Kanishek, Shivali and Alisha, and we have decided to take our dad's business forward. Our parents started it in 1989 in Rohru, Himachal Pradesh (171207), and what began with their hard work has grown into something our whole family is proud of.</p>
+    <p>We grew up around apple trees. We watched our parents care for the orchard through cold winters, spring blossom and busy harvest days, and we learned that good fruit takes patience, honest effort and respect for the land. Those lessons still guide us.</p>
+    <p>Today, we want to carry their work into a new chapter. We are keeping the values our parents built this business on, while making it easier for people to reach us, whether you are a family ordering a box, a shop owner or a wholesale buyer.</p>
+    <p>We can proudly say that our apples are among the finest in quality out there. Every season, from August to October, we aim to bring you fruit that is fresh, crisp and full of the flavour of the hills.</p>
+    <p>When you buy from Kasa's Nurture Grove, you are supporting our dream and a journey that started over three decades ago.</p>
+    <p>Welcome to our orchard.</p>
+  </div>
+  <img src="images/label.jpg" alt="Farm Fresh label of Kasa's Nurture Grove, established 1989">
+</section>
+
+<section id="apples">
+  <h2>Our apples</h2>
+  <div class="cards">
+    <article><h3>Family boxes</h3><p>Apples straight from the orchard for your home. Minimum order 5 kg.</p><a href="#order" data-type="Box order">Order a box</a></article>
+    <article><h3>Shops</h3><p>Stock your shelves with Rohru apples. Tell us how much you need and where.</p><a href="#order" data-type="Bulk enquiry">Enquire</a></article>
+    <article><h3>Wholesale and mandi</h3><p>Bulk quantities for traders during the harvest.</p><a href="#order" data-type="Bulk enquiry">Enquire in bulk</a></article>
+  </div>
+</section>
+
+<section id="gallery">
+  <h2>From our orchard</h2>
+  <div class="cards gallery">
+    <figure><img src="images/orchard-trees.jpg" alt="Apple trees laden with fruit, with hills behind" loading="lazy"><figcaption>On the tree</figcaption></figure>
+    <figure><img src="images/harvest.jpg" alt="A crate of freshly picked red apples under a tree" loading="lazy"><figcaption>Freshly picked</figcaption></figure>
+    <figure><img src="images/crates.jpg" alt="Stacked crates full of apples in the orchard" loading="lazy"><figcaption>Crated at harvest</figcaption></figure>
+  </div>
+</section>
+
+<section id="order">
+  <h2>Order or enquire</h2>
+  <p id="note">Harvest runs from August to October. You can send an enquiry any time of year.</p>
+  <form id="form">
+    <label>I want to<select name="type"><option>Box order</option><option>Bulk enquiry</option></select></label>
+    <label>Your name<input name="name" required autocomplete="name"></label>
+    <label>Phone number<input name="phone" type="tel" required autocomplete="tel" pattern="[0-9+ \-]{10,16}" title="Enter a 10 digit phone number"></label>
+    <label>Quantity in kg (minimum 5)<input name="qty" type="number" min="5" step="1" value="5" required></label>
+    <label class="wide">Delivery town or city<input name="city" required></label>
+    <label class="wide">Message (optional)<textarea name="msg" rows="3"></textarea></label>
+    <div class="actions wide">
+      <button class="btn" type="submit" value="whatsapp">Send on WhatsApp</button>
+      <button class="btn alt" type="submit" value="email">Send by email</button>
+    </div>
+    <p class="wide small">This opens WhatsApp or your email app with the details filled in. Press send there. Price, availability and delivery are confirmed by the orchard.</p>
+  </form>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p><strong>Kanishek Nathta</strong><br>Rohru, Shimla district, Himachal Pradesh 171207</p>
+  <p>Phone: <a href="tel:+916230379220">+91-6230379220</a><br>
+  WhatsApp: <a href="https://wa.me/916230379220" target="_blank" rel="noopener">Chat with us</a><br>
+  Email: <a href="mailto:kanisheknathta@gmail.com">kanisheknathta@gmail.com</a></p>
+</section>
+</main>
+<footer>© <span id="year">2026</span> Kasa's Nurture Grove · Est. 1989</footer>
+<script src="script.js"></script>
+</body>
+</html>
